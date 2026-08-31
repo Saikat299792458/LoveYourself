@@ -1,0 +1,34 @@
+# Built artifacts
+bin
+gen
+out
+build
+.gradle
+.artifacts
+
+# IDE files
+.idea
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Android Studio / IntelliJ
+/captures
+.externalNativeBuild
+.cxx
+
+# Secrets / Private
+google-services.json
